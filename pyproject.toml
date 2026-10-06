@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "googlesearch-cloud"
+version = "0.1.0"
+description = "Drop-in replacement for googlesearch-python's search(): Google results that keep working (no empty results, no 429s)."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "AutomationNation" }]
+keywords = ["googlesearch", "googlesearch-python", "google search", "google search api", "serp", "web search", "429"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+dependencies = ["requests>=2.20"]
+
+[project.urls]
+Homepage = "https://github.com/retracn/googlesearch-cloud"
+Guide = "https://retracn.github.io/automationnation-actors/guides/googlesearch-python-empty-results/"
+Issues = "https://github.com/retracn/googlesearch-cloud/issues"
+
+[tool.setuptools]
+packages = ["googlesearch_cloud"]
