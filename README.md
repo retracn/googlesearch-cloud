@@ -36,6 +36,22 @@ Each page of up to 10 results is one search on your Apify account: **$5 per 1,00
 
 The package calls [Google Custom Search API Alternative](https://apify.com/automationnation/google-custom-search-api), an Apify Actor that fetches live Google results through Apify's Google SERP proxy and returns them in the Custom Search JSON API format. The same endpoint is a drop-in for Google's Custom Search JSON API, which Google is retiring on 1 January 2027.
 
-More drop-ins for broken libraries: [pytrends-cloud](https://github.com/retracn/pytrends-cloud), [youtube-transcript-cloud](https://github.com/retracn/youtube-transcript-cloud), [jobspy-google](https://github.com/retracn/jobspy-google). Guide: [googlesearch-python returns empty results](https://retracn.github.io/automationnation-actors/guides/googlesearch-python-empty-results/).
-
 MIT licensed. Not affiliated with googlesearch-python or Google.
+
+## Related drop-ins
+
+Other free, open-source fixes for popular libraries that broke, all by the same author:
+
+| Fixes | Install |
+|---|---|
+| [pytrends without 429 errors](https://github.com/retracn/pytrends-cloud) | `pip install pytrends-apify` |
+| [youtube-transcript-api that works on servers](https://github.com/retracn/youtube-transcript-cloud) | `pip install youtube-transcript-apify` |
+| [youtube-search-python without the httpx proxies error](https://github.com/retracn/youtube-search-cloud) | `pip install youtube-search-cloud` |
+| [JobSpy with Google Jobs working](https://github.com/retracn/jobspy-google) | `pip install jobspy-google` |
+| [fast-flights without Google blocks](https://github.com/retracn/fast-flights-cloud) | `pip install fast-flights-cloud` |
+| [youtube-transcript (npm) in production](https://github.com/retracn/youtube-transcript-cloud-js) | `npm install youtube-transcript-cloud` |
+| [google-trends-api with dailyTrends working](https://github.com/retracn/google-trends-api-cloud) | `npm install google-trends-api-cloud` |
+| [app-store-scraper reviews past 500](https://github.com/retracn/app-store-scraper-cloud) | `npm install app-store-scraper-cloud` |
+| [Amadeus flight search after the shutdown](https://github.com/retracn/amadeus-cloud) | `npm install amadeus-cloud` |
+
+Prefer one connection for AI agents? The [AutomationNation MCP server](https://github.com/retracn/automationnation-mcp) gives Claude, Cursor and ChatGPT the same data as tools.

@@ -15,7 +15,7 @@ from time import sleep
 import requests
 
 __all__ = ["search", "SearchResult", "ENDPOINT"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 ENDPOINT = "https://automationnation--google-custom-search-api.apify.actor/customsearch/v1"
 MIN_TIMEOUT = 60  # each request fetches live Google results, usually in 4-10 s
